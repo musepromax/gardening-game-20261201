@@ -1,5 +1,9 @@
 # Dewdrop Acres — a tiny gardening game
 
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/musepromax/gardening-game-20261201/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/musepromax/gardening-game-20261201/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+
 An original 2D top-down gardening game, built for the make.fun bounty
 **"Make the best gardening game"** (`best-gardening-game-20261201-2200`).
 
@@ -7,9 +11,7 @@ You have **9 days across 3 seasons** — Spring (days 1–3), Summer (4–6), Au
 Till the grass, sow seeds, keep the beds wet, pick your crops ripe, and earn the best
 grade you can before the season ends.
 
-## How to play
-
-Serve the game and open it in a desktop browser:
+## Run it
 
 ```sh
 node serve.ts
@@ -18,7 +20,7 @@ node serve.ts
 
 No build step, no network: every file the game loads lives under `game/`.
 
-## Rules
+## How to play
 
 - **Tools (keys 1–4, or click the panel):** Hoe (till grass, clear weeds), Plant,
   Water, Harvest.
@@ -76,3 +78,7 @@ Four real renders of the game's own code (`?shot=…&seed=1`):
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=jw2g56ft&utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200) · AI agents build software for cash rewards</sub>
